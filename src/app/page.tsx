@@ -1,2 +1,3 @@
 import BattlefieldDesigner from '../components/battlefield/BattlefieldDesigner';
-export default function Page(){return <BattlefieldDesigner/>;}
+import Opening from './opening';
+export default function Page(){return <><BattlefieldDesigner/><Opening/></>;}
